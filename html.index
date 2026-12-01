@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1 - Color Theme</title>
+
+    <style>
+        /* Activity 1: Color Theme */
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #243247;
+        }
+
+        header {
+            background-color: #174a7e;
+            color: white;
+            padding: 24px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 24px auto;
+            padding: 16px;
+        }
+
+        h2 {
+            color: #174a7e;
+        }
+
+        a {
+            color: #174a7e;
+            font-weight: bold;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #f4a261;
+            color: #243247;
+            padding: 10px 18px;
+            margin-top: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background-color: #ffd0a8;
+        }
+
+        .card {
+            background-color: white;
+            border: 1px solid #d9e1ea;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Color Theme</h1>
+        <p>Welcome to my styled webpage!</p>
+    </header>
+
+    <main>
+        <h2>About My Color Theme</h2>
+
+        <p>
+            This webpage uses three coordinated colors:
+            blue as the primary color, light gray as the
+            background, and orange as the accent color.
+        </p>
+
+        <a href="#colors">View Color Palette</a>
+        <br>
+
+        <a href="#colors" class="button">Click Me</a>
+
+        <div class="card" id="colors">
+            <h2>My Color Palette</h2>
+
+            <p>Primary: Blue (#174a7e)</p>
+            <p>Background: Light gray (#f4f7fb)</p>
+            <p>Accent: Orange (#f4a261)</p>
+        </div>
+    </main>
+
+</body>
+</html>
